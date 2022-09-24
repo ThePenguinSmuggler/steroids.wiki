@@ -8,7 +8,7 @@ The r/steroids Wiki provides a unique and comprehensive compendium of knowledge 
 
 ## Critical Thinking
 
-Participation in this sub and with this habit requires one to execute [critical thinking](https://www.reddit.com/r/steroids/wiki/critical_thinking) very well, to determine truth from falsehood. Practice daily for best results.
+Participation in this sub and with this habit requires one to execute [critical thinking](/ThePenguinSmuggler/steroids/wiki/critical_thinking) very well, to determine truth from falsehood. Practice daily for best results.
 
 #🎗TABLE OF CONTENTS
 
